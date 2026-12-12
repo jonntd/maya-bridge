@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行时生成的本地演化日志（含个人使用记录）
+evolution.log
+
+# IDE
+.vscode/
+.idea/
